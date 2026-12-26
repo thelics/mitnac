@@ -11,7 +11,7 @@
 The license text lives inside `apply.sh` (one file, nothing else to download). From your project root:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<owner>/mitnac/main/apply.sh \
+curl -fsSL https://raw.githubusercontent.com/thelics/mitnac/main/apply.sh \
   | sh -s -- "Your Name or Company"
 ```
 
