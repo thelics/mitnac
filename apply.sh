@@ -217,4 +217,4 @@ chmod 644 "$DEST_ABS"
 
 echo "apply.sh: wrote $DEST for \"$NAME\" (year $YEAR). Commit it. Done."
 echo "Optionally add this badge to your README:"
-echo '  [![License: MITNAC-1.0](https://img.shields.io/badge/License-MITNAC--1.0-red.svg)](LICENSE)'
+echo '  ⚖️ [**License: MITNAC-1.0**](LICENSE)'

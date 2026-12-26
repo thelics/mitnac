@@ -1,6 +1,6 @@
 # MIT No AI Corporations License (`MITNAC-1.0`)
 
-[![License: MITNAC-1.0](https://img.shields.io/badge/License-MITNAC--1.0-red.svg)](LICENSE)
+⚖️ [**License: MITNAC-1.0**](LICENSE)
 
 **MIT for everyone except AI corporations.** Use, copy, modify, merge, publish, distribute, sublicense, and sell this work freely — unless you are an **AI Corporation** (an entity that offers to third parties general-purpose AI models it built or trained, free or paid, like Anthropic, OpenAI, Google, Meta, Microsoft, Amazon, Mistral, xAI, Alibaba, DeepSeek, and friends). Those companies get **zero** rights: no training, no fine-tuning, no distilling, no evaluating, no benchmarking, no scraping, no synthetic data from this Work. A violation is copyright infringement and is pursued in court.
 
@@ -32,7 +32,7 @@ Prefer not to run scripts? Download [`LICENSE`](LICENSE) and replace `[YEAR]` an
 ## Add the badge (optional)
 
 ```markdown
-[![License: MITNAC-1.0](https://img.shields.io/badge/License-MITNAC--1.0-red.svg)](LICENSE)
+⚖️ [**License: MITNAC-1.0**](LICENSE)
 ```
 
 ## Add the source-file header (optional, recommended)
